@@ -238,7 +238,7 @@ parse: [                 // 第三方解析接口（兜底）
 ],
 
 resources: [             // 资源站（苹果CMS类接口）
-  { name: "电影天堂", url: "http://caiji.dyttzyapi.com/api.php/provide/vod", type: 0, off: 1 },
+  { name: "电影天堂", url: "https://api.dyttcj.com/api.php/provide/vod", type: 0, off: 1 },
   { name: "非凡影视", url: "http://ffzy5.tv/api.php/provide/vod", type: 0, off: 1 },
   { name: "量子影视", url: "https://cj.lziapi.com/api.php/provide/vod", type: 0, off: 1 },
   { name: "360资源", url: "https://360zyzz.com/api.php/provide/vod", type: 0, off: 1 },
